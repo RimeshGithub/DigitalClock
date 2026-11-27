@@ -1,0 +1,46 @@
+name: digital_clock
+description: A full-screen landscape digital clock for Android (bedside/desk clock).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # State management
+  provider: ^6.1.2
+
+  # Persist user settings locally
+  shared_preferences: ^2.3.2
+
+  # Keep the screen awake while the app is in the foreground
+  wakelock_plus: ^1.2.8
+
+  # Read and adjust device screen brightness
+  screen_brightness: ^1.0.1
+
+  # Read battery percentage
+  battery_plus: ^6.1.1
+
+  # Custom color picker dialog for background/font color
+  flutter_colorpicker: ^1.1.0
+
+  flutter_launcher_icons: ^0.13.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
